@@ -1,1 +1,1 @@
-print("sum of i : 30")
+print("sum of i : 80")
